@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waroeng Seblak - Sensasi Pedas Prasmanan & Paket Sultan</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- STICKY NAVBAR -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="assets/logo.jpg" alt="Logo Waroeng Seblak" class="nav-logo-img">
+                Waroeng<span class="highlight">Seblak</span>
+            </a>
+            <nav class="nav-menu">
+                <a href="#beranda" class="nav-link active">Beranda</a>
+                <a href="#menu-paket" class="nav-link">Menu Paket</a>
+                <a href="#menu-minuman" class="nav-link">Minuman</a>
+                <a href="#kustomizer" class="nav-link-badge">Seblak Prasmanan <span class="badge">Racik</span></a>
+                <a href="#pemesanan" class="nav-link">Pemesanan Online</a>
+                <a href="#generator-banner" class="nav-link">Banner Kustom</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="cart-btn" onclick="toggleCart()">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="beranda" class="hero-section">
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-tagline">🌶️ Waroeng Seblak - Prasmanan & Paket Sultan</span>
+                <h1>Pedasnya <span class="glow-text">Membara</span> Cita Rasa Istimewa!</h1>
+                <p>Selamat datang di Waroeng Seblak! Kami menyajikan berbagai pilihan Seblak Paket lengkap serta Seblak Prasmanan bebas pilih topping sendiri. Sesuaikan level kepedasanmu dari S0 hingga tingkat Profesor!</p>
+                <div class="hero-buttons">
+                    <a href="#kustomizer" class="btn btn-primary btn-glow">Mulai Racik Prasmanan 🥣</a>
+                    <a href="#pemesanan" class="btn btn-secondary">Pesan Online Sekarang</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>45+</h3>
+                        <p>Topping Prasmanan</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>8 Tingkat</h3>
+                        <p>Pilihan Kepedasan</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>10 Paket</h3>
+                        <p>Seblak Siap Saji</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="seblak-showcase-container">
+                    <div class="steam-container">
+                        <div class="steam steam-1"></div>
+                        <div class="steam steam-2"></div>
+                        <div class="steam steam-3"></div>
+                    </div>
+                    <!-- Large circular visual containing the uploaded shop logo -->
+                    <div class="glowing-bowl-outer">
+                        <div class="bowl-inner">
+                            <img src="assets/logo.jpg" alt="Logo Waroeng Seblak" class="hero-dish-img">
+                            <div class="overlay-gradient-bowl"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AUTHENTIC MENU PAKET SECTION (PHOTOS 2 & 3) -->
+    <section id="menu-paket" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Menu <span class="highlight">Paket Seblak</span></h2>
+                <p>Praktis, lezat, dan kenyang! Pilihan paket seblak favorit dengan komposisi bumbu kencur khas yang mantap.</p>
+            </div>
+            <div class="menu-grid">
+                <!-- Paket 1 -->
+                <div class="menu-card">
+                    <div class="card-image">
+                        <div class="badge-price">Rp 10.000</div>
+                        <div class="spicy-level-badge">🌶️ S0 - S3</div>
+                        <div class="card-img-placeholder menu-p1-bg"></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Seblak Original</h3>
+                        <p class="ingredients-list"><strong>Bahan:</strong> Irisan sosis, irisan pentol, kerupuk bawang, kerupuk bintang, mie, telur, sayur.</p>
+                        <div class="card-footer">
+                            <button class="btn btn-sm btn-outline-primary" onclick="buySignature('Seblak Original', 10000, 'Paket', 2, ['Sosis', 'Pentol', 'Kerupuk Bawang', 'Kerupuk Bintang', 'Mie', 'Telur', 'Sayur'])">Pesan Cepat</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Paket 2 -->
+                <div class="menu-card">
+                    <div class="card-image">
+                        <div class="badge-price">Rp 13.000</div>
+                        <div class="spicy-level-badge">🌶️ S0 - S3</div>
+                        <div class="card-img-placeholder menu-p2-bg"></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Seblak Original Topping</h3>
+                        <p class="ingredients-list"><strong>Bahan:</strong> Paket Original + Cumi Kembang + Chikuwa.</p>
+                        <div class="card-footer">
+                            <button class="btn btn-sm btn-outline-primary" onclick="buySignature('Seblak Original Topping', 13000, 'Paket', 2, ['Sosis', 'Pentol', 'Kerupuk Bawang', 'Kerupuk Bintang', 'Mie', 'Telur', 'Sayur', 'Cumi Kembang', 'Chikuwa'])">Pesan Cepat</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Paket 3 -->
+                <div class="menu-card">
+                    <div class="card-image">
+                        <div class="badge-price">Rp 12.000</div>
+                        <div class="spicy-level-badge">🌶️ S0 - S3</div>
+                        <div class="card-img-placeholder menu-p3-bg"></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Seblak Ceker</h3>
+                        <p class="ingredients-list"><strong>Bahan:</strong> Paket Original + Ceker Ayam Lembut.</p>
+                        <div class="card-footer">
+                            <button class="btn btn-sm btn-outline-primary" onclick="buySignature('Seblak Ceker', 12000, 'Paket', 2, ['Sosis', 'Pentol', 'Kerupuk Bawang', 'Kerupuk Bintang', 'Mie', 'Telur', 'Sayur', 'Ceker Ayam'])">Pesan Cepat</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Paket 4 -->
+                <div class="menu-card popular">
+                    <div class="popular-ribbon">FAVORIT ⭐</div>
+                    <div class="card-image">
+                        <div class="badge-price">Rp 15.000</div>
+                        <div class="spicy-level-badge">🌶️ S0 - S3</div>
+                        <div class="card-img-placeholder menu-p4-bg"></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Seblak Ceker Topping</h3>
+                        <p class="ingredients-list"><strong>Bahan:</strong> Paket Original + Ceker + Cumi Kembang + Chikuwa.</p>
+                        <div class="card-footer">
+                            <button class="btn btn-sm btn-primary" onclick="buySignature('Seblak Ceker Topping', 15000, 'Paket', 2, ['Sosis', 'Pentol', 'Kerupuk Bawang', 'Kerupuk Bintang', 'Mie', 'Telur', 'Sayur', 'Ceker', 'Cumi Kembang', 'Chikuwa'])">Pesan Cepat</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Paket 5 -->
+                <div class="menu-card">
+                    <div class="card-image">
+                        <div class="badge-price">Rp 15.000</div>
+                        <div class="spicy-level-badge">🌶️ S0 - S3</div>
+                        <div class="card-img-placeholder menu-p5-bg"></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Seblak Sosis Jumbo</h3>
+                        <p class="ingredients-list"><strong>Bahan:</strong> Paket Original + Sosis Jumbo Premium.</p>
+                        <div class="card-footer">
+                            <button class="btn btn-sm btn-outline-primary" onclick="buySignature('Seblak Sosis Jumbo', 15000, 'Paket', 2, ['Sosis', 'Pentol', 'Kerupuk Bawang', 'Kerupuk Bintang', 'Mie', 'Telur', 'Sayur', 'Sosis Jumbo'])">Pesan Cepat</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Paket 6 -->
+                <div class="menu-card">
+                    <div class="card-image">
+                        <div class="badge-price">Rp 18.000</div>
+                        <div class="spicy-level-badge">🌶️ S0 - S3</div>
+                        <div class="card-img-placeholder menu-p6-bg"></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Seblak Sosis Jumbo Topping</h3>
+                        <p class="ingredients-list"><strong>Bahan:</strong> Paket Original + Sosis Jumbo + Cumi Kembang + Chikuwa.</p>
+                        <div class="card-footer">
+                            <button class="btn btn-sm btn-outline-primary" onclick="buySignature('Seblak Sosis Jumbo Topping', 18000, 'Paket', 2, ['Sosis', 'Pentol', 'Kerupuk Bawang', 'Kerupuk Bintang', 'Mie', 'Telur', 'Sayur', 'Sosis Jumbo', 'Cumi Kembang', 'Chikuwa'])">Pesan Cepat</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Paket 7 -->
+                <div class="menu-card">
+                    <div class="card-image">
+                        <div class="badge-price">Rp 15.000</div>
+                        <div class="spicy-level-badge">🌶️ S0 - S3</div>
+                        <div class="card-img-placeholder menu-p7-bg"></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Seblak Bakso Jumbo</h3>
+                        <p class="ingredients-list"><strong>Bahan:</strong> Paket Original + Bakso Sapi Jumbo.</p>
+                        <div class="card-footer">
+                            <button class="btn btn-sm btn-outline-primary" onclick="buySignature('Seblak Bakso Jumbo', 15000, 'Paket', 2, ['Sosis', 'Pentol', 'Kerupuk Bawang', 'Kerupuk Bintang', 'Mie', 'Telur', 'Sayur', 'Bakso Jumbo'])">Pesan Cepat</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Paket 8 -->
+                <div class="menu-card">
+                    <div class="card-image">
+                        <div class="badge-price">Rp 18.000</div>
+                        <div class="spicy-level-badge">🌶️ S0 - S3</div>
+                        <div class="card-img-placeholder menu-p8-bg"></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Seblak Bakso Jumbo Topping</h3>
+                        <p class="ingredients-list"><strong>Bahan:</strong> Paket Original + Bakso Jumbo + Cumi Kembang + Chikuwa.</p>
+                        <div class="card-footer">
+                            <button class="btn btn-sm btn-outline-primary" onclick="buySignature('Seblak Bakso Jumbo Topping', 18000, 'Paket', 2, ['Sosis', 'Pentol', 'Kerupuk Bawang', 'Kerupuk Bintang', 'Mie', 'Telur', 'Sayur', 'Bakso Jumbo', 'Cumi Kembang', 'Chikuwa'])">Pesan Cepat</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Paket 9 -->
+                <div class="menu-card popular">
+                    <div class="popular-ribbon">BEST VALUE ⭐</div>
+                    <div class="card-image">
+                        <div class="badge-price">Rp 25.000</div>
+                        <div class="spicy-level-badge">🌶️ S0 - S3</div>
+                        <div class="card-img-placeholder menu-p9-bg"></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Seblak Full Topping</h3>
+                        <p class="ingredients-list"><strong>Bahan:</strong> Paket Original + Cumi Kembang + Chikuwa + Sosis Jumbo + Dumpling Keju/Ayam + Telur Puyuh.</p>
+                        <div class="card-footer">
+                            <button class="btn btn-sm btn-primary" onclick="buySignature('Seblak Full Topping', 25000, 'Paket', 2, ['Sosis', 'Pentol', 'Kerupuk Bawang', 'Kerupuk Bintang', 'Mie', 'Telur', 'Sayur', 'Cumi Kembang', 'Chikuwa', 'Sosis Jumbo', 'Dumpling Keju/Ayam', 'Telur Puyuh'])">Pesan Cepat</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Paket 10 -->
+                <div class="menu-card popular sultan-card">
+                    <div class="popular-ribbon sultan-ribbon">👑 REKOMENDASI SULTAN</div>
+                    <div class="card-image">
+                        <div class="badge-price">Rp 35.000</div>
+                        <div class="spicy-level-badge">🌶️🌶️ PROFS</div>
+                        <div class="card-img-placeholder menu-p10-bg"></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Seblak Full Topping Spesial</h3>
+                        <p class="ingredients-list"><strong>Bahan Komplit:</strong> Paket Original + Cumi Kembang + Chikuwa + Sosis Jumbo + Dumpling Keju/Ayam + Telur Puyuh + Udang Gulung + Jamur Enoki + Odeng + Cuanki Lidah + Pilus Cikur.</p>
+                        <div class="card-footer">
+                            <button class="btn btn-sm btn-primary btn-glow" onclick="buySignature('Seblak Full Topping Spesial', 35000, 'Paket', 4, ['Komplit Sultan (Full Topping Spesial)'])">Pesan Cepat 👑</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AUTHENTIC DRINKS SECTION (PHOTO 4) -->
+    <section id="menu-minuman" class="drinks-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Menu <span class="highlight">Minuman Segar</span></h2>
+                <p>Redakan rasa pedas membara seblakmu dengan aneka pilihan minuman dingin yang manis dan menyegarkan!</p>
+            </div>
+            
+            <div class="drinks-grid">
+                <!-- Drink 1 -->
+                <div class="drink-card glass">
+                    <div class="drink-info">
+                        <h3>Air Mineral Biasa / Dingin</h3>
+                        <p>Air mineral kemasan botol segar.</p>
+                        <span class="drink-price">Rp 3.000</span>
+                    </div>
+                    <button class="btn-add-drink" onclick="buySignature('Air Mineral Biasa / Dingin', 3000, 'Minuman', 0, ['Dingin/Biasa'])">+</button>
+                </div>
+                <!-- Drink 2 -->
+                <div class="drink-card glass">
+                    <div class="drink-info">
+                        <h3>Es Teh / Teh Hangat</h3>
+                        <p>Teh manis seduh tradisional.</p>
+                        <span class="drink-price">Rp 3.000</span>
+                    </div>
+                    <button class="btn-add-drink" onclick="buySignature('Es Teh / Teh Hangat', 3000, 'Minuman', 0, ['Manis'])">+</button>
+                </div>
+                <!-- Drink 3 -->
+                <div class="drink-card glass">
+                    <div class="drink-info">
+                        <h3>Es Jeruk / Jeruk Hangat</h3>
+                        <p>Perasan jeruk manis alami asli.</p>
+                        <span class="drink-price">Rp 4.000</span>
+                    </div>
+                    <button class="btn-add-drink" onclick="buySignature('Es Jeruk / Jeruk Hangat', 4000, 'Minuman', 0, ['Jeruk Asli'])">+</button>
+                </div>
+                <!-- Drink 4 -->
+                <div class="drink-card glass">
+                    <div class="drink-info">
+                        <h3>Nutrisari</h3>
+                        <p>Aneka rasa jeruk buah segar dingin.</p>
+                        <span class="drink-price">Rp 4.000</span>
+                    </div>
+                    <button class="btn-add-drink" onclick="buySignature('Nutrisari', 4000, 'Minuman', 0, ['Dingin'])">+</button>
+                </div>
+                <!-- Drink 5 -->
+                <div class="drink-card glass">
+                    <div class="drink-info">
+                        <h3>TeaJus</h3>
+                        <p>Teh rasa buah pilihan segar murah.</p>
+                        <span class="drink-price">Rp 3.000</span>
+                    </div>
+                    <button class="btn-add-drink" onclick="buySignature('TeaJus', 3000, 'Minuman', 0, ['Dingin'])">+</button>
+                </div>
+                <!-- Drink 6 -->
+                <div class="drink-card glass">
+                    <div class="drink-info">
+                        <h3>Pop Ice</h3>
+                        <p>Minuman blend aneka rasa manis favorit.</p>
+                        <span class="drink-price">Rp 5.000</span>
+                    </div>
+                    <button class="btn-add-drink" onclick="buySignature('Pop Ice', 5000, 'Minuman', 0, ['Blended'])">+</button>
+                </div>
+                <!-- Drink 7 -->
+                <div class="drink-card glass">
+                    <div class="drink-info">
+                        <h3>Es Cappucino / Cappucino Hangat</h3>
+                        <p>Kopi susu cappucino dingin berselera.</p>
+                        <span class="drink-price">Rp 5.000</span>
+                    </div>
+                    <button class="btn-add-drink" onclick="buySignature('Es Cappucino / Cappucino Hangat', 5000, 'Minuman', 0, ['Cappucino'])">+</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE SEBLAK CUSTOMIZER SECTION (PRASMANAN BASED - PHOTOS 2 & 5) -->
+    <section id="kustomizer" class="customizer-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Seblak <span class="highlight">Prasmanan Kustom</span></h2>
+                <p>Pilih bahan dasar karbohidrat, tambahkan topping Sultan sepuasnya secara prasmanan, dan atur takaran cabai sendokmu sendiri!</p>
+            </div>
+            
+            <div class="customizer-container">
+                <!-- Control Panel (Left Side) -->
+                <div class="control-panel glass">
+                    <!-- Step 1: Base -->
+                    <div class="form-group">
+                        <label class="group-title"><span class="step-num">1</span> Pilih Karbo & Bahan Dasar (Bawaan)</label>
+                        <div class="checkbox-grid">
+                            <div class="custom-checkbox">
+                                <input type="checkbox" id="base-k-bawang" value="Kerupuk Bawang" checked disabled>
+                                <label for="base-k-bawang">
+                                    <span class="item-name">Kerupuk Bawang</span>
+                                    <span class="item-price">Bawaan</span>
+                                </label>
+                            </div>
+                            <div class="custom-checkbox">
+                                <input type="checkbox" id="base-k-bintang" value="Kerupuk Bintang" checked disabled>
+                                <label for="base-k-bintang">
+                                    <span class="item-name">Kerupuk Bintang</span>
+                                    <span class="item-price">Bawaan</span>
+                                </label>
+                            </div>
+                            <div class="custom-checkbox">
+                                <input type="checkbox" id="base-mie" value="Mie Kuning" onchange="updateCustomizer()">
+                                <label for="base-mie">
+                                    <span class="item-name">Mie Kuning 🍜</span>
+                                    <span class="item-price">+Rp 2.000</span>
+                                </label>
+                            </div>
+                            <div class="custom-checkbox">
+                                <input type="checkbox" id="base-bihun" value="Bihun" onchange="updateCustomizer()">
+                                <label for="base-bihun">
+                                    <span class="item-name">Bihun 🍜</span>
+                                    <span class="item-price">+Rp 2.000</span>
+                                </label>
+                            </div>
+                            <div class="custom-checkbox">
+                                <input type="checkbox" id="base-makaroni" value="Makaroni" onchange="updateCustomizer()">
+                                <label for="base-makaroni">
+                                    <span class="item-name">Makaroni 🥯</span>
+                                    <span class="item-price">+Rp 2.000</span>
+                                </label>
+                            </div>
+                            <div class="custom-checkbox">
+                                <input type="checkbox" id="base-kwetiau" value="Kwetiau" onchange="updateCustomizer()">
+                                <label for="base-kwetiau">
+                                    <span class="item-name">Kwetiau 🍜</span>
+                                    <span class="item-price">+Rp 2.000</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Toppings Organized by Categories from Photo 2 & 5 -->
+                    <div class="form-group">
+                        <label class="group-title"><span class="step-num">2</span> Tambah Toppings Prasmanan</label>
+                        
+                        <h4 class="category-subtitle">🥟 Cuanki & Keringan</h4>
+                        <div class="checkbox-grid" style="margin-bottom: 1.5rem;">
+                            <div class="custom-checkbox topping-item" data-id="batagor">
+                                <input type="checkbox" id="top-batagor" value="Batagor Kering" data-price="2500" onchange="updateCustomizer()">
+                                <label for="top-batagor">
+                                    <span class="item-name">Batagor Kering</span>
+                                    <span class="item-price">+Rp 2.500</span>
+                                </label>
+                            </div>
+                            <div class="custom-checkbox topping-item" data-id="siomay">
+                                <input type="checkbox" id="top-siomay" value="Siomay Kering" data-price="2000" onchange="updateCustomizer()">
+                                <label for="top-siomay">
+                                    <span class="item-name">Siomay Kering</span>
+                                    <span class="item-price">+Rp 2.000</span>
+                                </label>
+                            </div>
+                            <div class="custom-checkbox topping-item" data-id="cuankilidah">
+                                <input type="checkbox" id="top-cuankilidah" value="Cuanki Lidah" data-price="2000" onchange="updateCustomizer()">
+                                <label for="top-cuankilidah">
+                                    <span class="item-name">Cuanki Lidah</span>
+                                    <span class="item-price">+Rp 2.000</span>
+                                </label>
+                            </div>
+                            <div class="custom-checkbox topping-item" data-id="cuankitahu">
+                                <input type="checkbox" id="top-cuankitahu" value="Cuanki Tahu" data-price="2000" onchange="updateCustomizer()">
+                                <label for="top-cuankitahu">
+                                    <span class="item-name">Cuanki Tahu</span>
+                                    <span class="item-price">+Rp 2.000</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <h4 class="category-subtitle">🥩 Daging, Bakso & Ceker</h4>
+                        <div class="checkbox-grid" style="margin-bottom: 1.5rem;">
+                            <div class="custom-checkbox topping-item" data-id="ceker">
+                                <input type="checkbox" id="top-ceker" value="Ceker Ayam" data-price="4000" onchange="updateCustomizer()">
+                                <label for="top-ceker">
+                                    <span class="item-name">Ceker Ayam 🐓</span>
+                                    <span class="item-price">+Rp 4.000</span>
+                                </label>
+                            </div>
+                            <div class="custom-checkbox topping-item" data-id="bakso">
+                                <input type="checkbox" id="top-bakso" value="Bakso Jumbo" data-price="4000" onchange="updateCustomizer()">
+                                <label for="top-bakso">
+                                    <span class="item-name">Bakso Jumbo 🥩</span>
+                                    <span class="item-price">+Rp 4.000</span>
+                                </label>
+                            </div>
+                            <div class="custom-checkbox topping-item" data-id="sosis">
+                                <input type="checkbox" id="top-sosis" value="Sosis Jumbo" data-price="3000" onchange="updateCustomizer()">
+                                <label for="top-sosis">
+                                    <span class="item-name">Sosis Jumbo 🌭</span>
+                                    <span class="item-price">+Rp 3.000</span>
+                                </label>
+                            </div>
+                            <div class="custom-checkbox topping-item" data-id="pentol">
+                                <input type="checkbox" id="top-pentol" value="Pentol Daging" data-price="3000" onchange="updateCustomizer()">
+                                <label for="top-pentol">
+                                    <span class="item-name">Pentol Daging 🧆</span>
+                                    <span class="item-price">+Rp 3.000</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <h4 class="category-subtitle">🦀 Olahan Seafood & Dumpling</h4>
+                        <div class="checkbox-grid">
+                            <div class="custom-checkbox topping-item" data-id="dumpling">
+                                <input type="checkbox" id="top-dumpling" value="Dumpling Keju" data-price="4500" onchange="updateCustomizer()">
+                                <label for="top-dumpling">
+                                    <span class="item-name">Dumpling Keju 🧀</span>
+                                    <span class="item-price">+Rp 4.500</span>
+                                </label>
+                            </div>
+                            <div class="custom-checkbox topping-item" data-id="dumplingayam">
+                                <input type="checkbox" id="top-dumplingayam" value="Dumpling Ayam" data-price="4500" onchange="updateCustomizer()">
+                                <label for="top-dumplingayam">
+                                    <span class="item-name">Dumpling Ayam 🍗</span>
+                                    <span class="item-price">+Rp 4.500</span>
+                                </label>
+                            </div>
+                            <div class="custom-checkbox topping-item" data-id="chikuwa">
+                                <input type="checkbox" id="top-chikuwa" value="Chikuwa" data-price="3000" onchange="updateCustomizer()">
+                                <label for="top-chikuwa">
+                                    <span class="item-name">Chikuwa 🍥</span>
+                                    <span class="item-price">+Rp 3.000</span>
+                                </label>
+                            </div>
+                            <div class="custom-checkbox topping-item" data-id="cumikembang">
+                                <input type="checkbox" id="top-cumikembang" value="Cumi Kembang" data-price="4000" onchange="updateCustomizer()">
+                                <label for="top-cumikembang">
+                                    <span class="item-name">Cumi Kembang 🦑</span>
+                                    <span class="item-price">+Rp 4.000</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Spice Level (Authentic Hot Level from Photo 3) -->
+                    <div class="form-group">
+                        <label class="group-title"><span class="step-num">3</span> Takaran Tingkat Kepedasan</label>
+                        <div class="spicy-control">
+                            <input type="range" id="spice-level" min="0" max="7" value="2" class="range-slider" oninput="updateCustomizer()">
+                            <div class="spice-labels">
+                                <span>S0</span>
+                                <span>S1</span>
+                                <span>S2</span>
+                                <span>S3</span>
+                                <span>Prof</span>
+                                <span>Prof x2</span>
+                                <span>Prof x3</span>
+                                <span>Prof x4 🔥</span>
+                            </div>
+                        </div>
+                        <div id="spice-description" class="spice-desc text-orange">
+                            S2 - Pedas Sedang (2 Sendok)
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Gravy Type -->
+                    <div class="form-group">
+                        <label class="group-title"><span class="step-num">4</span> Tipe Penyajian Kuah</label>
+                        <div class="radio-group">
+                            <input type="radio" id="gravy-nyemek" name="gravy" value="Nyemek" checked onchange="updateCustomizer()">
+                            <label for="gravy-nyemek" class="radio-label">Kuah Nyemek (Kental Mantap)</label>
+                            
+                            <input type="radio" id="gravy-banjir" name="gravy" value="Banjir" onchange="updateCustomizer()">
+                            <label for="gravy-banjir" class="radio-label">Kuah Banjir (Segar Melimpah)</label>
+
+                            <input type="radio" id="gravy-kering" name="gravy" value="Kering" onchange="updateCustomizer()">
+                            <label for="gravy-kering" class="radio-label">Seblak Kering (Goreng Tumis)</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Visual Bowl (Right Side) -->
+                <div class="bowl-visualizer glass">
+                    <div class="visualizer-header">
+                        <h3>Visualisasi Mangkok Seblakmu</h3>
+                        <span class="live-tag">LIVE PREVIEW</span>
+                    </div>
+
+                    <div class="bowl-container">
+                        <!-- Steam animation effect -->
+                        <div class="steam-container visualizer-steam">
+                            <div class="steam steam-1"></div>
+                            <div class="steam steam-2"></div>
+                            <div class="steam steam-3"></div>
+                        </div>
+
+                        <!-- Interactive Layered Bowl -->
+                        <div class="bowl-graphic">
+                            <div class="bowl-edge"></div>
+                            
+                            <!-- Broth (Changes color and glow dynamically via JS) -->
+                            <div id="visual-broth" class="bowl-broth level-2-broth">
+                                <div class="chili-particles"></div>
+                            </div>
+                            
+                            <!-- Base layer (Kerupuk Bawaan) -->
+                            <div class="topping-layer base-kerupuk-visual active"></div>
+
+                            <!-- Conditional topping layers -->
+                            <div id="vis-mie" class="topping-layer layer-mie"></div>
+                            <div id="vis-bihun" class="topping-layer layer-bihun"></div>
+                            <div id="vis-makaroni" class="topping-layer layer-makaroni"></div>
+                            <div id="vis-kwetiau" class="topping-layer layer-kwetiau"></div>
+                            
+                            <div id="vis-batagor" class="topping-layer layer-batagor"></div>
+                            <div id="vis-siomay" class="topping-layer layer-siomay"></div>
+                            <div id="vis-cuankilidah" class="topping-layer layer-cuankilidah"></div>
+                            <div id="vis-cuankitahu" class="topping-layer layer-cuankitahu"></div>
+                            
+                            <div id="vis-ceker" class="topping-layer layer-ceker"></div>
+                            <div id="vis-bakso" class="topping-layer layer-bakso"></div>
+                            <div id="vis-sosis" class="topping-layer layer-sosis"></div>
+                            <div id="vis-pentol" class="topping-layer layer-pentol"></div>
+                            
+                            <div id="vis-dumpling" class="topping-layer layer-dumpling"></div>
+                            <div id="vis-dumplingayam" class="topping-layer layer-dumplingayam"></div>
+                            <div id="vis-chikuwa" class="topping-layer layer-chikuwa"></div>
+                            <div id="vis-cumikembang" class="topping-layer layer-cumikembang"></div>
+
+                            <!-- Egg layers (Default bawaan seblak) -->
+                            <div class="topping-layer layer-telur active"></div>
+                            
+                            <!-- Fire glow wrapper for high spice -->
+                            <div id="fire-overlay" class="fire-glow-effect"></div>
+                        </div>
+                    </div>
+
+                    <!-- Summary Info and CTA -->
+                    <div class="visualizer-summary">
+                        <div class="price-box">
+                            <span class="price-label">Estimasi Harga Prasmanan:</span>
+                            <span class="price-amount" id="custom-total-price">Rp 12.000</span>
+                        </div>
+                        <button class="btn btn-primary btn-block btn-glow" onclick="addCustomToCart()">
+                            Masukkan Racikan ke Keranjang 🛒
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW: DEDICATED ONLINE ORDERING & THERMAL RECEIPT PREVIEW SECTION -->
+    <section id="pemesanan" class="order-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Kasir & <span class="highlight">Pemesanan Online</span></h2>
+                <p>Isi formulir pengiriman, pilih metode pembayaran, lihat struk pembelian thermal otomatis, lalu cetak atau kirim pesanan langsung!</p>
+            </div>
+
+            <div class="order-container">
+                <!-- Delivery & Payment Form (Left) -->
+                <div class="order-form-panel glass">
+                    <h3 class="panel-subtitle">📝 Formulir Pengiriman & Pembayaran</h3>
+                    <form id="online-order-form" onsubmit="event.preventDefault();">
+                        <!-- Cara Pengambilan (Fulfillment) Option -->
+                        <div class="form-group-direct" style="margin-bottom: 1.2rem;">
+                            <label style="margin-bottom: 0.6rem; display: block; font-size: 0.88rem; font-weight: 600; color: var(--text-muted);">📍 Cara Pengambilan Pesanan</label>
+                            <div class="fulfillment-selector">
+                                <div class="fulfillment-option active" id="opt-delivery" onclick="setFulfillment('delivery')">
+                                    <span class="fulfillment-icon">🛵</span>
+                                    <div class="fulfillment-info">
+                                        <span class="fulfillment-title">Antar Pesanan</span>
+                                        <span class="fulfillment-desc">Kurir Warung (+Rp 5.000)</span>
+                                    </div>
+                                </div>
+                                <div class="fulfillment-option" id="opt-pickup" onclick="setFulfillment('pickup')">
+                                    <span class="fulfillment-icon">🛍️</span>
+                                    <div class="fulfillment-info">
+                                        <span class="fulfillment-title">Ambil di Tempat</span>
+                                        <span class="fulfillment-desc">Ambil Sendiri (Rp 0)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group-direct">
+                            <label for="order-fullname">Nama Lengkap Penerima</label>
+                            <input type="text" id="order-fullname" placeholder="Contoh: Nuril Pamekasan" value="" required oninput="updateReceiptFromForm()">
+                        </div>
+
+                        <div class="form-group-direct">
+                            <label for="order-whatsapp">Nomor WhatsApp HP</label>
+                            <input type="text" id="order-whatsapp" placeholder="Contoh: 085732857626" value="" required oninput="updateReceiptFromForm()">
+                        </div>
+
+                        <!-- Delivery Address Group -->
+                        <div class="form-group-direct" id="address-delivery-group">
+                            <label for="order-address-delivery">Alamat Pengiriman Lengkap</label>
+                            <textarea id="order-address-delivery" rows="3" placeholder="Nama Jalan, RT/RW, Dusun, Desa/Kecamatan, Kabupaten Pamekasan" required oninput="updateReceiptFromForm()"></textarea>
+                        </div>
+
+                        <!-- Pickup Shop Address Group (Shown when Pickup is selected) -->
+                        <div class="form-group-direct" id="pickup-info-group" style="display: none; margin-bottom: 1.2rem;">
+                            <label>📍 Alamat Pengambilan Langsung</label>
+                            <div class="pickup-address-card glass">
+                                <p class="pickup-shop-title">WAROENG SEBLAK BUDDAGAN</p>
+                                <p class="pickup-shop-desc">RGR3+2RC JL. raya pamekasan - sumenep, Asemmanis, Buddagan, Kec. Pademawu, Kabupaten Pamekasan, Jawa Timur 69323</p>
+                                <a href="https://maps.google.com/?q=RGR3%2B2RC+Buddagan+Pademawu+Pamekasan" target="_blank" class="pickup-maps-link">🗺️ Lihat di Google Maps (Petunjuk Jalan)</a>
+                            </div>
+                        </div>
+
+                        <!-- Payment Option -->
+                        <div class="form-group-direct" style="margin-top: 1rem;">
+                            <label for="order-payment">Metode Pembayaran</label>
+                            <select id="order-payment" onchange="handlePaymentChange()">
+                                <option value="COD" selected>COD (Bayar Tunai di Tempat)</option>
+                                <option value="QRIS">QRIS (Gopay/Dana/OVO/ShopeePay)</option>
+                                <option value="BCA">Transfer Bank BCA</option>
+                            </select>
+                        </div>
+
+                        <!-- Dynamic Payment Details Box (QRIS, BCA, COD) -->
+                        <div id="payment-details-box" class="payment-details-box glass" style="margin-top: 1rem; display: none;">
+                            <!-- QRIS Details -->
+                            <div id="payment-qris-details" class="payment-details-content" style="display: none;">
+                                <h4 class="payment-title">Scan QRIS Resmi Waroeng Seblak</h4>
+                                <p class="payment-desc">Pindai kode QRIS di bawah menggunakan GoPay, DANA, OVO, ShopeePay, LinkAja, atau m-Banking Anda:</p>
+                                <div class="qris-img-container">
+                                    <img src="assets/qris.jpg" alt="QRIS Waroeng Seblak" class="qris-code-img">
+                                    <div class="qris-scan-line"></div>
+                                </div>
+                                <div class="qris-info-badge">
+                                    <span class="merchant-name">WAROENG SEBLAK PAMEKASAN</span>
+                                    <span class="merchant-nmid">NMID: ID1025373814611</span>
+                                </div>
+                                <p class="payment-note">⚠️ Setelah memindai, harap lampirkan tangkapan layar (screenshot) bukti pembayaran sukses saat mengirim pesanan lewat WhatsApp!</p>
+                            </div>
+
+                            <!-- BCA Bank Details -->
+                            <div id="payment-bca-details" class="payment-details-content" style="display: none;">
+                                <h4 class="payment-title">Transfer Bank BCA</h4>
+                                <p class="payment-desc">Silakan transfer nominal total belanja Anda ke rekening resmi berikut:</p>
+                                <div class="bank-card">
+                                    <div class="bank-logo-row">
+                                        <span class="bank-name">BCA</span>
+                                        <span class="bank-chip">📟</span>
+                                    </div>
+                                    <div class="bank-acc-num">192-054-7626</div>
+                                    <div class="bank-acc-holder">a.n. WAROENG SEBLAK PAMEKASAN</div>
+                                </div>
+                                <p class="payment-note">⚠️ Harap kirimkan foto/screenshot resi bukti transfer sukses saat mengirim pesanan lewat WhatsApp!</p>
+                            </div>
+
+                            <!-- COD Details -->
+                            <div id="payment-cod-details" class="payment-details-content" style="display: none;">
+                                <h4 class="payment-title">COD (Cash on Delivery)</h4>
+                                <p class="payment-desc" id="payment-cod-text">Bayar tunai secara langsung kepada kurir saat pesanan seblak tiba di rumah Anda.</p>
+                            </div>
+                        </div>
+
+                        <div class="form-group-direct" style="margin-top: 1rem; margin-bottom: 0;">
+                            <label for="order-notes">Catatan Khusus (Opsional)</label>
+                            <input type="text" id="order-notes" placeholder="Contoh: Ceker extra empuk, level pedas dikurangi kencurnya" oninput="updateReceiptFromForm()">
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Thermal Receipt Preview (Right) -->
+                <div class="receipt-preview-panel glass">
+                    <div class="preview-header">
+                        <h3>Pratinjau Struk Pembelian</h3>
+                        <span class="live-tag">RECEIPT PREVIEW</span>
+                    </div>
+
+                    <!-- Printable thermal receipt wrapping -->
+                    <div class="receipt-outer-wrapper">
+                        <div id="receipt-print-area" class="thermal-receipt">
+                            <div class="receipt-jagged-top"></div>
+                            <div class="receipt-content">
+                                <div class="receipt-header">
+                                    <img src="assets/logo.jpg" alt="Logo Waroeng Seblak" class="receipt-logo">
+                                    <h2>WAROENG SEBLAK</h2>
+                                    <p class="receipt-shop-info">Buddagan, Pademawu, Pamekasan<br>Telp: 0857-3285-7626</p>
+                                </div>
+
+                                <div class="receipt-divider">================================</div>
+
+                                <div class="receipt-meta">
+                                    <div>No. Nota: <span id="r-nota">#WS-10394</span></div>
+                                    <div>Tanggal : <span id="r-date">02/06/2026 12:00</span></div>
+                                    <div>Kasir   : Sistem Online</div>
+                                </div>
+
+                                <div class="receipt-divider">--------------------------------</div>
+
+                                <div class="receipt-customer">
+                                    <div>Pelanggan : <span id="r-cust">Pencinta Seblak</span></div>
+                                    <div>WhatsApp  : <span id="r-wa">-</span></div>
+                                    <div class="address-wrap">Kirim Ke  : <span id="r-address">Pamekasan, Madura</span></div>
+                                    <div>Bayar     : <span id="r-pay">COD</span></div>
+                                </div>
+
+                                <div class="receipt-divider">--------------------------------</div>
+
+                                <!-- Dynamically populated items -->
+                                <div class="receipt-items" id="r-items-list">
+                                    <div class="r-item-row">
+                                        <div class="r-item-name">Belum ada seblak yang dipilih</div>
+                                    </div>
+                                </div>
+
+                                <div class="receipt-divider">--------------------------------</div>
+
+                                <div class="receipt-totals">
+                                    <div class="r-total-row">
+                                        <span>Subtotal</span>
+                                        <span id="r-subtotal">Rp 0</span>
+                                    </div>
+                                    <div class="r-total-row">
+                                        <span>Ongkos Kirim</span>
+                                        <span id="r-shipping">Rp 5.000</span>
+                                    </div>
+                                    <div class="receipt-divider">--------------------------------</div>
+                                    <div class="r-total-row grand-total">
+                                        <span>TOTAL AKHIR</span>
+                                        <span id="r-grand-total">Rp 5.000</span>
+                                    </div>
+                                </div>
+
+                                <div class="receipt-divider">================================</div>
+
+                                <!-- Barcode generator styled using pure CSS for authentic thermal receipt style -->
+                                <div class="receipt-barcode-container">
+                                    <div class="receipt-barcode">
+                                        <div class="bar bar-1"></div><div class="bar bar-2"></div><div class="bar bar-3"></div><div class="bar bar-2"></div><div class="bar bar-4"></div><div class="bar bar-1"></div><div class="bar bar-3"></div><div class="bar bar-1"></div><div class="bar bar-2"></div><div class="bar bar-4"></div><div class="bar bar-2"></div>
+                                    </div>
+                                    <p class="receipt-barcode-text" id="r-barcode-text">#WS-10394</p>
+                                </div>
+
+                                <div class="receipt-footer">
+                                    <p>TERIMA KASIH & SELAMAT MAKAN</p>
+                                    <p>Pedasnya Membakar Jiwa, Bikin Nagih!</p>
+                                </div>
+                            </div>
+                            <div class="receipt-jagged-bottom"></div>
+                        </div>
+                    </div>
+
+                    <!-- Receipt Actions -->
+                    <div class="receipt-actions">
+                        <button class="btn btn-secondary" onclick="printReceipt()">🖨️ Cetak Struk Belanja</button>
+                        <button class="btn btn-primary btn-glow" onclick="submitFinalOrderWhatsApp()">📱 Kirim & Bayar via WA</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BANNER GENERATOR SECTION (THE CUSTOM IMAGE FEATURE FOR THE USER) -->
+    <section id="generator-banner" class="banner-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Generator <span class="highlight">Banner Promosi</span></h2>
+                <p>Sesuaikan desain promosi Waroeng Seblak Anda sendiri. Tulis nama warung, slogan, masukkan kontak, dan unduh banner resolusi tinggi secara instan!</p>
+            </div>
+
+            <div class="banner-generator-container">
+                <!-- Control Panel -->
+                <div class="generator-controls glass">
+                    <h3 class="panel-subtitle">📝 Kustomisasi Informasi</h3>
+                    
+                    <div class="form-control-item">
+                        <label for="banner-shop-name">Nama Warung Seblak</label>
+                        <input type="text" id="banner-shop-name" value="Waroeng Seblak" placeholder="Contoh: Waroeng Seblak Kang Asep" oninput="renderBanner()">
+                    </div>
+
+                    <div class="form-control-item">
+                        <label for="banner-tagline">Slogan / Slogan Promosi</label>
+                        <input type="text" id="banner-tagline" value="Sensasi Pedas Prasmanan & Paket Sultan!" placeholder="Contoh: Beli 1 Gratis Senyuman Kasir" oninput="renderBanner()">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-control-item">
+                            <label for="banner-max-spicy">Level Pedas Maksimal</label>
+                            <select id="banner-max-spicy" onchange="renderBanner()">
+                                <option value="Level Profesor" selected>Tingkat Profesor</option>
+                                <option value="Profesor x4">Profesor x4 (Maksimal)</option>
+                                <option value="Super Pedas S3">Super Pedas S3</option>
+                                <option value="Pedas Prasmanan">Pedas Prasmanan</option>
+                            </select>
+                        </div>
+                        <div class="form-control-item">
+                            <label for="banner-theme">Warna Tema Banner</label>
+                            <select id="banner-theme" onchange="renderBanner()">
+                                <option value="crimson" selected>Merah Membara</option>
+                                <option value="dark">Hitam Premium</option>
+                                <option value="orange">Oranye Lava</option>
+                                <option value="gold">Kuning Rempah</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-control-item">
+                            <label for="banner-phone">Nomor WA / Kontak</label>
+                            <input type="text" id="banner-phone" value="0857-3285-7626" oninput="renderBanner()">
+                        </div>
+                        <div class="form-control-item">
+                            <label for="banner-instagram">Username Instagram</label>
+                            <input type="text" id="banner-instagram" value="@waroeng.seblak.pamekasan" oninput="renderBanner()">
+                        </div>
+                    </div>
+
+                    <div class="form-control-item">
+                        <label for="banner-address">Alamat Warung</label>
+                        <input type="text" id="banner-address" value="RGR3+2RC JL. raya pamekasan - sumenep,asemmanis,buddagan,kec. pademawu, kabupaten pamekasan, jawa timur 69323" oninput="renderBanner()">
+                    </div>
+
+                    <h3 class="panel-subtitle" style="margin-top: 1.5rem;">🎨 Kustomisasi Visual</h3>
+                    
+                    <div class="form-control-item">
+                        <label>Pilih Gambar Latar Belakang</label>
+                        <div class="bg-selector-grid">
+                            <div class="bg-option active" onclick="selectBannerBg('bg1', this)">
+                                <span class="bg-label">Lava Fiery</span>
+                            </div>
+                            <div class="bg-option" onclick="selectBannerBg('bg2', this)">
+                                <span class="bg-label">Wood Rustic</span>
+                            </div>
+                            <div class="bg-option" onclick="selectBannerBg('bg3', this)">
+                                <span class="bg-label">Dark Slate</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-control-item">
+                        <label for="banner-custom-image">Atau Unggah Foto Sendiri</label>
+                        <div class="file-upload-wrapper">
+                            <input type="file" id="banner-custom-image" accept="image/*" onchange="handleBannerImageUpload(event)">
+                            <span class="file-upload-btn">📁 Unggah Foto</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Canvas Preview -->
+                <div class="generator-preview glass">
+                    <div class="preview-header">
+                        <h3>Pratinjau Desain Banner</h3>
+                        <span class="canvas-dimensions">Size: 1080 x 1080 (Insta Post)</span>
+                    </div>
+                    
+                    <!-- HTML5 Canvas Hidden under responsive scale wrapper -->
+                    <div class="canvas-wrapper">
+                        <canvas id="banner-canvas" width="1080" height="1080"></canvas>
+                    </div>
+
+                    <div class="preview-actions">
+                        <button class="btn btn-secondary" onclick="renderBanner()">🔄 Refresh Kanvas</button>
+                        <button class="btn btn-primary btn-glow" onclick="downloadBanner()">💾 Unduh Gambar (PNG)</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="kontak" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Kunjungi <span class="highlight">Warung Kami</span></h2>
+                    <p class="contact-intro">Kami menyajikan semangkuk seblak pedas hangat beraroma kencur segar dan gurih setiap harinya. Silakan mampir atau pesan secara online!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <span class="icon">📍</span>
+                            <div>
+                                <h4>Alamat Warung</h4>
+                                <p>RGR3+2RC JL. raya pamekasan - sumenep,asemmanis,buddagan,kec. pademawu, kabupaten pamekasan, jawa timur 69323</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <span class="icon">📞</span>
+                            <div>
+                                <h4>Hubungi Kami</h4>
+                                <p>+62 857-3285-7626 (WhatsApp)</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <span class="icon">🕒</span>
+                            <div>
+                                <h4>Jam Operasional</h4>
+                                <p>Setiap Hari: 11.00 - 22.00 WIB</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Feedback Form -->
+                <div class="contact-form glass">
+                    <h3>Kirim Masukan & Saran</h3>
+                    <form id="suggest-form" onsubmit="event.preventDefault(); alert('Terima kasih! Saran Anda telah kami terima untuk peningkatan kualitas Waroeng Seblak.'); document.getElementById('suggest-form').reset();">
+                        <div class="form-group-direct">
+                            <label for="contact-name">Nama Lengkap</label>
+                            <input type="text" id="contact-name" placeholder="Masukkan nama Anda" required>
+                        </div>
+                        <div class="form-group-direct">
+                            <label for="contact-email">Email</label>
+                            <input type="email" id="contact-email" placeholder="Masukkan email Anda" required>
+                        </div>
+                        <div class="form-group-direct">
+                            <label for="contact-msg">Saran / Testimoni</label>
+                            <textarea id="contact-msg" rows="4" placeholder="Tuliskan saran Anda tentang cita rasa bumbu kencur dan pedas Profesor kami..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Kirim Saran</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SHOPPING CART SIDEBAR (DRAWER) -->
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="cart-header">
+            <h3>Keranjang Seblakmu 🛒</h3>
+            <button class="close-cart-btn" onclick="toggleCart()">✕</button>
+        </div>
+        <div id="cart-items" class="cart-items-container">
+            <!-- Dynamically populated via JS -->
+            <div class="cart-empty-state">
+                <span class="empty-icon">🍜</span>
+                <p>Keranjang belanjamu kosong! Yuk pilih seblak paket atau racik prasmanan kustommu.</p>
+            </div>
+        </div>
+        <div class="cart-footer-drawer">
+            <div class="cart-total-info">
+                <span>Total Belanja:</span>
+                <span id="cart-total-amount">Rp 0</span>
+            </div>
+            <!-- Input WhatsApp Owner -->
+            <div class="owner-wa-group">
+                <label for="owner-wa-number">Kirim Pesanan Ke (No. WA Toko)</label>
+                <input type="text" id="owner-wa-number" value="6285732857626" placeholder="628xxxxxxxxxx">
+            </div>
+            <button class="btn btn-primary btn-block btn-glow" onclick="checkoutWhatsApp()">Pesan via WhatsApp 📱</button>
+        </div>
+    </div>
+    <div id="cart-overlay" class="cart-overlay" onclick="toggleCart()"></div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <img src="assets/logo.jpg" alt="Logo Waroeng Seblak" class="footer-logo-img">
+                    Waroeng<span class="highlight">Seblak</span>
+                </a>
+                <p>Membawa cita rasa seblak tradisional Bandung naik kelas dengan pilihan prasmanan premium dan tingkat kepedasan terjamin.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigasi</h4>
+                <a href="#beranda">Beranda</a>
+                <a href="#menu-paket">Menu Paket</a>
+                <a href="#menu-minuman">Menu Minuman</a>
+                <a href="#kustomizer">Prasmanan Racik</a>
+                <a href="#pemesanan">Pemesanan Online</a>
+            </div>
+            <div class="footer-socials">
+                <h4>Ikuti Kami</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">📱 WA</a>
+                    <a href="#" class="social-icon">📸 IG</a>
+                    <a href="#" class="social-icon">🎵 TT</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Waroeng Seblak Bandung. Hak Cipta Dilindungi Undang-Undang. 🌶️</p>
+        </div>
+    </footer>
+
+    <!-- App Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>
